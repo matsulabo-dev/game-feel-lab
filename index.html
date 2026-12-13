@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A hands-on game feel reference. Compare twelve playable effects, tune their numbers, and take the code into your own game.">
+<meta name="color-scheme" content="dark">
+<title>Game Feel Lab — An interactive reference</title>
+<link rel="icon" type="image/svg+xml" href="./icon.svg">
+<link rel="stylesheet" href="./styles.css">
+<script defer src="./js/init.js"></script>
+<script defer src="./js/movement.js"></script>
+<script defer src="./js/impact.js"></script>
+<script defer src="./js/expression.js"></script>
+<script defer src="./js/app.js"></script>
+</head>
+<body>
+<a class="skip" href="#experiment" data-t="skip">Skip to experiment</a>
+<header class="mast">
+<div class="frame mast-inner">
+  <a href="./" class="wordmark" aria-label="Game Feel Lab"><img src="./icon.svg" alt="" width="32" height="32"> GAME<span>FEEL</span>LAB</a>
+  <span class="edition">FIELD MANUAL / 001</span>
+  <div class="mast-right"><a class="source" href="https://github.com/rkcocoa-cpu/game-feel-lab">GitHub <span aria-hidden="true">↗</span></a><div class="lang" aria-label="Language"><button type="button" data-lang="en" lang="en" aria-pressed="true">EN</button><button type="button" data-lang="ja" lang="ja" aria-pressed="false">JA</button></div></div>
+</div>
+</header>
+<main class="frame">
+  <section class="intro" aria-labelledby="page-title">
+    <div>
+      <p class="eyebrow"><span aria-hidden="true"></span><span data-t="introLabel">THE INTERACTIVE REFERENCE</span></p>
+      <h1 id="page-title" data-t="title">Make it <em>feel</em> right.</h1>
+      <p class="lede" data-t="intro">Play the difference. Tune the numbers. Take the code.</p>
+    </div>
+    <div class="hero-stamp" aria-hidden="true"><strong>12</strong><span>EXPERIMENTS<br>VANILLA CANVAS</span></div>
+  </section>
+  <div class="mobile-route"><label for="lab-select" data-t="index">Experiment index</label><select id="lab-select"></select></div>
+  <div class="layout">
+    <aside class="rail"><nav aria-label="Experiment index" id="lab-nav"></nav><div class="rail-tail">GFL / <span>R01</span></div></aside>
+    <section id="experiment" class="experiment" aria-labelledby="demo-title" tabindex="-1">
+      <header class="demo-head">
+        <div><p class="spec" id="demo-meta"></p><h2 id="demo-title"></h2></div>
+        <div class="toggle"><span class="toggle-label" data-t="effect">EFFECT</span><div class="switcher" role="group" aria-label="Effect"><button type="button" id="off" aria-pressed="false">OFF</button><button type="button" id="on" aria-pressed="true">ON</button></div></div>
+      </header>
+      <p class="tagline" id="tagline"></p>
+      <div class="scope">
+        <div class="scope-bar"><span><i></i> <span data-t="live">LIVE SIMULATION</span></span><span id="stage-mode">FX ON</span></div>
+        <canvas id="stage" width="640" height="352" aria-describedby="instructions">Canvas required for the simulation. The explanation and code are below.</canvas>
+        <div id="sim-status" class="scope-readout" hidden></div>
+      </div>
+      <div class="controls" id="controls"></div>
+      <p class="hint" id="instructions"></p>
+      <section class="notes"><h3 data-t="readout">What to watch for</h3><p id="note"></p></section>
+    </section>
+    <aside class="tuner" aria-labelledby="tuner-title">
+      <div class="tuner-head"><div><p class="spec" data-t="instrument">INSTRUMENT / A</p><h2 id="tuner-title" data-t="tuning">Tuning</h2></div><button type="button" id="reset" class="plain" data-t="reset">Reset values</button></div>
+      <div id="sliders"></div>
+      <div class="export"><button id="copy-json" type="button" data-t="copyJson">Copy JSON</button><button id="copy-code" type="button" data-t="copyCode">Copy code</button></div>
+      <button id="motion" class="plain motion" type="button" aria-pressed="false" data-t="motion">Reduce motion</button>
+    </aside>
+    <section class="code-panel">
+      <details id="code-details"><summary><span><small data-t="extract">TAKE IT WITH YOU</small><strong data-t="snippet">Minimal JavaScript snippet</strong></span></summary>
+        <p data-t="snippetHelp">The snippet follows your slider values. Paste it into a prototype and connect it to your own update or rendering loop.</p>
+        <pre tabindex="0"><code id="snippet"></code></pre>
+        <button class="plain" id="copy-snippet" type="button" data-t="copyCode">Copy code</button>
+      </details>
+    </section>
+  </div>
+  <noscript><p>JavaScript is required to run the experiments. <a href="https://github.com/rkcocoa-cpu/game-feel-lab">Read the reference on GitHub.</a></p></noscript>
+  <p id="announce" class="sr" role="status"></p>
+  <div id="toast" hidden aria-hidden="true"></div>
+  <dialog id="copy-dialog"><form method="dialog"><h2 data-t="manualCopy">Copy manually</h2><label for="copy-text" data-t="manualCopyDesc">Select and copy this text.</label><textarea id="copy-text" readonly rows="7"></textarea><button type="submit" data-t="close">Close</button></form></dialog>
+</main>
+<footer class="frame footer"><span>GAME FEEL LAB / MIT</span><a href="https://github.com/rkcocoa-cpu/game-feel-lab/blob/main/docs/defaults.md" data-t="defaults">Default values ↗</a><a href="https://github.com/rkcocoa-cpu/game-feel-lab/blob/main/rules/game-feel.md" data-t="rules">Agent rules ↗</a></footer>
+</body>
+</html>
