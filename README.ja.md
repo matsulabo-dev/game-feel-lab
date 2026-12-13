@@ -1,6 +1,6 @@
 # Game Feel Lab
 
-[実験室を開く](https://rkcocoa-cpu.github.io/game-feel-lab/) · [English](README.md) · [初期値の一覧](docs/defaults.md)
+[実験室を開く](https://matsulabo-dev.github.io/game-feel-lab/) · [English](README.md) · [初期値の一覧](docs/defaults.md)
 
 ![Game Feel Lab の操作画面と実験デモ](docs/screenshot.webp)
 
